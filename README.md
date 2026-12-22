@@ -11,7 +11,8 @@ Link for running program: https://sangerapp.streamlit.app/
 ## ✨ Tutorial
 
 ### 🧬 Input paired `.ab1` Sanger reads (forward and reverse)
-  <img width="1225" height="603" alt="image" src="https://github.com/user-attachments/assets/b0f24f27-62cc-409e-a171-4df269c2c16b" />
+  <img width="1225" height="603" alt="image" src="https://github.com/user-attachments/assets/6279f2f6-fbce-4755-812e-3a6604cb4541" />
+
 
 ### ✂️ Automatic quality-based trimming
   
@@ -20,13 +21,16 @@ Link for running program: https://sangerapp.streamlit.app/
 - Window Size: 10 (Size of sliding window for quality assessment)
 - Adjustment: 0 (How much bp further must the Best Window be to override the First Acceptable Window? If the adjustment is 0, select the First Acceptable Window.)
   
-  <img width="465" height="567" alt="image" src="https://github.com/user-attachments/assets/8c1be7a2-62b3-4bea-bdd3-a3c47bd7ad26" />
+  <img width="465" height="567" alt="image" src="https://github.com/user-attachments/assets/5bcaa8fd-997c-453b-b998-400ca82a6e59" />
+
 
 ### Results
 - 🔁 Reverse complement + reverse Phred score handling
-  <img width="1512" height="490" alt="image" src="https://github.com/user-attachments/assets/984ca118-234c-4f47-8979-7fbf49825a1e" />
+  <img width="1512" height="490" alt="image" src="https://github.com/user-attachments/assets/668a3e3a-95c3-417d-938e-7d82e875ce9b" />
+
 - 🧩 Overlap alignment
-  <img width="1515" height="657" alt="image" src="https://github.com/user-attachments/assets/bf2b5900-1b3c-4d7f-8565-558abccd817c" />
+  <img width="1515" height="657" alt="image" src="https://github.com/user-attachments/assets/184bff46-e0c7-44f1-944b-0b5cda9d70ec" />
+
 - 📊 Output stats
   |   Metric  | Value |
   | --------- | ----- |
@@ -47,9 +51,11 @@ Link for running program: https://sangerapp.streamlit.app/
   |Reverse_Kept_Region_bp|  24 - 937|
 
 - 💾 Export to FASTA, CSV
-  <img width="1186" height="179" alt="image" src="https://github.com/user-attachments/assets/228b01c5-1571-40b4-b679-dde72112508d" />
+  <img width="1186" height="179" alt="image" src="https://github.com/user-attachments/assets/ae13892a-a166-4da2-b6c0-2495f8ada942" />
+
 - 💾 (Optional) Blast Result
-  <img width="1487" height="582" alt="image" src="https://github.com/user-attachments/assets/a7fd8034-7207-4a66-b30c-e377c1ecd1d2" />
+  <img width="1487" height="582" alt="image" src="https://github.com/user-attachments/assets/642604bb-e1ca-4f14-ae41-2c3f3f5f38cc" />
+
 - 🌐 Web interface (Streamlit) — runs locally or on Streamlit Cloud
 
 ---
